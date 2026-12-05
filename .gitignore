@@ -51,4 +51,3 @@ logs/
 # Build outputs (if you add a build step)
 dist/
 build/
-.sandcastle/
